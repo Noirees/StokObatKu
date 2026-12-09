@@ -1,6 +1,5 @@
+# PHP Backend
+/stokobatku_api/*.php linguist-language=PHP linguist-detectable=true
 
-# PHP files
-/stokobatku_api/*.php linguist-language=PHP
-
-# SQL database
-/stokobatku.sql linguist-language=SQL
+# SQL Database
+/stokobatku.sql linguist-language=SQL linguist-detectable=true
