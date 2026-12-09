@@ -1,2 +1,6 @@
-stokobatku_api/*.php linguist-language=PHP
-*.sql linguist-language=SQL
+
+# PHP files
+/stokobatku_api/*.php linguist-language=PHP
+
+# SQL database
+/stokobatku.sql linguist-language=SQL
