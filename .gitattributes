@@ -1,1 +1,2 @@
 stokobatku_api/*.php linguist-language=PHP
+*.sql linguist-language=SQL
